@@ -492,4 +492,9 @@ if __name__ == "__main__":
     print("  Craftland Bulk — Backend API")
     print("  http://localhost:8080")
     print("=" * 64)
-    app.run(host="0.0.0.0", port=5002, threaded=True, debug=False)
+    app.run(
+    host="0.0.0.0",
+    port=int(os.environ.get("PORT", 5002)),
+    threaded=True,
+    debug=False
+    )
